@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FIX : empêche Tailwind de limiter la largeur */
+.container {
+    max-width: 100% !important;
+    width: 100% !important;
+}
